@@ -33,3 +33,6 @@ The google interview went pretty well, most of my workload will be reduced in th
 
 11/15/2026:
 Registered for next semester classes this week, only taking 13 credits and that will continue from here on out so I'm going to have so much more time now.
+
+11/22/2026:
+Thanksgiving break!! Good time to deload and get ready for finals.
