@@ -36,3 +36,6 @@ Registered for next semester classes this week, only taking 13 credits and that 
 
 11/22/2026:
 Thanksgiving break!! Good time to deload and get ready for finals.
+
+11/29/2026:
+Thanksgiving break was so wonderful. Now its time to get back to work for the next two weeks. I have a lot I need to get done so I just need to put my head down and do it.
